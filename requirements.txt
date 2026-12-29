@@ -1,0 +1,4 @@
+# Python 3.9 was used for the reported experiments.
+torch>=2.0
+numpy>=1.21
+tqdm>=4.60
